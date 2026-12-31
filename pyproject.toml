@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "researchswarm"
+version = "0.1.0"
+description = "Hybrid multi-agent autonomous scientific research framework combining Google Antigravity CLI, tmux Workers, SQLite DAG scheduling, reusable research skills, and a real-time Streamlit dashboard."
+readme = "README.md"
+license = { text = "Apache-2.0" }
+requires-python = ">=3.10"
+keywords = ["ai-research", "multi-agent", "antigravity", "tmux", "sqlite", "streamlit", "optimization"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: Apache Software License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = [
+    "streamlit>=1.38.0,<2.0.0",
+    "altair>=5.0.0,<7.0.0",
+    "pandas>=2.0.0,<4.0.0",
+    "numpy>=1.26.0,<3.0.0",
+    "psutil>=5.9.0,<8.0.0",
+    "jsonschema>=4.20.0,<5.0.0",
+]
+
+[project.scripts]
+researchswarm = "research_system.hybrid_cli:main"
+researchswarm-cycle = "research_system.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["research_system*", "research_monitor*"]

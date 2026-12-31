@@ -1,0 +1,22 @@
+{
+  "study_id": "sphere_extension_v1",
+  "reference_baseline": "sphere_random_search",
+  "dimension": 5,
+  "lower_bound": -5.12,
+  "upper_bound": 5.12,
+  "evaluation_budget": 1000,
+  "seeds": [42, 43, 44, 45, 46],
+  "problems": {
+    "Sphere": [
+      "RandomSearch",
+      "GaussianHillClimb_LinearDecay",
+      "GaussianHillClimb_FixedSigma",
+      "OnePlusOneES_1FifthRestart"
+    ],
+    "Rastrigin": [
+      "RandomSearch",
+      "OnePlusOneES_1FifthRestart"
+    ]
+  },
+  "planned_total_runs": 30
+}

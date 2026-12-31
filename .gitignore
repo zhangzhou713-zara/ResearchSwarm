@@ -1,0 +1,46 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+.venv/
+venv/
+env/
+research_monitor/.venv/
+
+# Local runtime state, databases, logs, private conversations & experiment runs
+research_system/data/
+research_monitor/data/
+examples/sphere_optimization/logs/
+examples/sphere_optimization/results/
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+*.log
+*.sock
+*.lock
+*.tmp
+
+# Secrets, tokens & local environment overrides
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+*secret*
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
